@@ -1,0 +1,3 @@
+# Los algoritmos usan solo la biblioteca estándar.
+# matplotlib se usa únicamente para generar las figuras del informe.
+matplotlib>=3.8
